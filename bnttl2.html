@@ -1,0 +1,199 @@
+<marquee></marquee><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bandtols - Official Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            overflow-x: hidden;
+        }
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            opacity: 0;
+            transform: translateY(-50px);
+            animation: introHeader 2s ease-out forwards;
+        }
+        .motto {
+            font-size: 24px;
+            margin: 20px 0;
+        }
+        .section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(50px);
+            animation: introSection 1.5s ease-out 1.5s forwards;
+        }
+        .member {
+            display: inline-block;
+            width: 22%;
+            margin: 10px 1%;
+            text-align: center;
+        }
+        .member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .former-member {
+            text-align: center;
+        }
+        .former-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .gigs ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .gigs li {
+            background-color: #f9f9f9;
+            margin: 10px 0;
+            padding: 10px;
+            border-left: 5px solid #222;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+        }
+        /* Keyframes untuk animasi intro */
+        @keyframes introHeader {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes introSection {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The Bandtols</h1>
+        <p class="motto">"Rocking the Stage with Unforgettable Rhythms and Soulful Melodies"</p>
+    </header>
+
+    <section class="section">
+        <h2>Anggota Band Saat Ini</h2>
+        <div class="member">
+            <img src="jani.jfif" alt="Vokalis">
+            <h3>Vokalis</h3>
+            <p>Nama: Ashfiya Andjani </p>
+            <p>Mantan backing vokal artis terkenal yang akhirnya bersekolah di SMA PRESTASI PRIMA, menjadikan dia incaran para band untuk menjadi vokalis. Yang akhirnya Andjani memutuskan untuk bergabung The Bandtols</p>
+        </div>
+        <div class="member">
+            <img src="nanda.jfif" alt="Bassist">
+            <h3>Bassist</h3>
+            <p>Nama: Ananda Putra</p>
+            <p>Mantan anggota dari sebuah band cafe dari jakarta dan akhirnya pindah dan gabung dengan THE BANDTOLS.</p>
+        </div>
+        <div class="member">
+            <img src="ape.jfif" alt="Drummer">
+            <h3>Drummer</h3>
+            <p>Nama: Marvel Adyuta H</p>
+            <p>Marvel Adyuta adalah seorang yang bertalenta dalam bermusik, ia mengasah bakat drummernya mulai pada usia 5 tahun. Dengan bakatnya itu kini Marvel Adyuta adalah member penting yang memberikan efek luar basa pada band.</p>
+        </div>
+        <div class="member">
+            <img src="pujo.jfif" alt="Guitarist">
+            <h3>Guitarist</h3>
+            <p>Nama: Mahedi Pujo P</p>
+            <p>Seorang pengamen keroncong yang direkrut masuk kedalam band.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Mantan Anggota</h2>
+        <div class="former-member">
+            <img src="nitro.jfif" alt="Mantan Bassist">
+            <h3>Mantan Bassist</h3>
+            <p>Nama: Janitro Angger P</p>
+            <p>Janitro telah mengakhiri karir musik bersama the bandtol pada tahun 2025. Janitro dikenal maniak musik yang bermain di dalam band diposisi bass ia sempat mengikuti gigs bandtol perdana di saintek fair yang digelar di sekolah PRESTASI PRIMA. Dan UPH Collage menjadi saksi last performance dari seorang bassist yang fenomenal.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Pengalaman Gigs</h2>
+        <p>The Bandtols telah tampil di berbagai acara dan venue. Berikut adalah beberapa tempat yang telah mereka kunjungi:</p>
+        <div class="gigs">
+            <ul id="gigs-list">
+                <li data-url="https://thebandtols-gigs.com/garage">
+                    <span class="preview-img" style="background-image: url('sepeda.jpg');"></span>
+                    Garage
+                </li>
+                <li data-url="https://thebandtols-gigs.com/awesome-skool-fest">
+                    <span class="preview-img" style="background-image: url('awesome_skool_fest.jpg');"></span>
+                    Awesome Skool Fest
+                </li>
+                <li data-url="https://thebandtols-gigs.com/uph-collage">
+                    <span class="preview-img" style="background-image: url('uph_collage.jpg');"></span>
+                    UPH Collage
+                </li>
+                <li data-url="https://thebandtols-gigs.com/saintek-fair">
+                    <span class="preview-img" style="background-image: url('saintek2024.jfif');"></span>
+                    Saintek Fair
+                </li>
+                <li data-url="https://thebandtols-gigs.com/sma-chartarbuana">
+                    <span class="preview-img" style="background-image: url('sma_chartarbuana.jpg');"></span>
+                    SMA Chartarbuana
+                </li>
+                <li data-url="https://thebandtols-gigs.com/kafekustik">
+                    <span class="preview-img" style="background-image: url('kafekustik.jpg');"></span>
+                    Kafekustik
+                </li>
+                <li data-url="https://thebandtols-gigs.com/prambors">
+                    <span class="preview-img" style="background-image: url('prambors.jpg');"></span>
+                    Prambors
+                </li>
+            </ul>
+        </div>
+        <script>
+            // JavaScript untuk menangani klik dan redirect ke domain baru
+            const gigsItems = document.querySelectorAll('#gigs-list li');
+            
+            gigsItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    // Ambil URL dari atribut data-url dan redirect
+                    const url = item.getAttribute('data-url');
+                    if (url) {
+                        window.location.href = url; // Redirect ke domain baru
+                    }
+                });
+            });
+        </script>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 The Bandtols. All rights reserved.</p>
+    </footer>
+</body>
+</html>
